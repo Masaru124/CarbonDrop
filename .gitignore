@@ -1,0 +1,10 @@
+
+# Local databases & Python caches
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
